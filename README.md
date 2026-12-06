@@ -19,7 +19,7 @@
 
 ## 安装 · Install
 
-Chrome 应用商店审核中。 Clipdan is under review in the Chrome Web Store.
+[在 Chrome 应用商店安装 · Available in the Chrome Web Store](https://chromewebstore.google.com/detail/clipdan/gnfecbinbcmhhglaplipmflhkkfmlehj)
 
 ## 反馈 · Feedback
 
