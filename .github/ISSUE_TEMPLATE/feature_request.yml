@@ -1,0 +1,21 @@
+name: 功能建议 · Feature request
+description: 告诉我们你想用 Clipdan 完成什么
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先看[官网开发计划](https://clipdan.app/roadmap/)。如果已有类似条目，请在扩展里登录后打开「开发计划」投票。
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景
+      description: 你在什么情况下遇到这个需求？现在是怎么处理的？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望 Clipdan 怎么做
+      description: 请举一个例子，说明你希望看到的结果。
+    validations:
+      required: true

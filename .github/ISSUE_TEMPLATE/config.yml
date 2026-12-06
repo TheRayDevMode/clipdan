@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私下联系 · Email support
+    url: mailto:support@clipdan.app
+    about: 涉及个人信息的问题请发邮件到 support@clipdan.app。
+  - name: 开发计划与投票 · Roadmap and voting
+    url: https://clipdan.app/roadmap/
+    about: 查看开发计划，已有条目请在扩展里登录后投票。
