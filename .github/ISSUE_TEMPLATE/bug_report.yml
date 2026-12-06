@@ -1,0 +1,29 @@
+name: 问题反馈 · Bug report
+description: 报告可复现的问题或异常
+body:
+  - type: markdown
+    attributes:
+      value: GitHub Issue 是公开的。请勿附上邮箱、API Key、访问令牌或其他个人信息。
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 请写明在哪个页面、点了什么，以及问题出现的频率。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 实际结果和预期结果
+      description: 请描述实际发生了什么，以及你原本预期看到什么。
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Clipdan 诊断信息
+      description: |
+        在扩展设置中打开「关于」→「帮助与反馈」，在「反馈问题」下点「复制诊断信息」。
+        如果面板或词卡报错，优先点错误旁的「复制诊断信息」，以便附上错误码。
+        预览并检查内容后，点「复制」再粘贴到这里。请勿贴邮箱、API Key 或访问令牌。
+      render: text
